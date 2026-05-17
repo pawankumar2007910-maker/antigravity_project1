@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Drift Racing</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="1024" height="768"></canvas>
+        
+        <!-- UI Overlays -->
+        <div id="ui-main-menu" class="screen active">
+            <h1 class="neon-text">NEON DRIFT</h1>
+            <button id="btn-start">START GAME</button>
+            <div class="controls-info">
+                <p>Controls: WASD / Arrows to Drive</p>
+                <p>Spacebar to Handbrake/Drift</p>
+            </div>
+        </div>
+
+        <div id="ui-hud" class="screen">
+            <div class="hud-top-left">
+                <div id="hud-level">Level: 1</div>
+            </div>
+            <div class="hud-top-center">
+                <div id="hud-time">Time: 00:00</div>
+            </div>
+            <div class="hud-bottom-right">
+                <div id="hud-speed">0 MPH</div>
+            </div>
+        </div>
+
+        <div id="ui-level-complete" class="screen">
+            <h2 class="neon-text success">LEVEL COMPLETE</h2>
+            <p id="level-stats">Time: --</p>
+            <button id="btn-next-level">NEXT LEVEL</button>
+        </div>
+
+        <div id="ui-game-over" class="screen">
+            <h2 class="neon-text danger">TIME UP!</h2>
+            <button id="btn-restart">RESTART</button>
+        </div>
+        
+        <div id="ui-game-won" class="screen">
+            <h2 class="neon-text success">YOU BEAT THE GAME!</h2>
+            <button id="btn-play-again">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
